@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="hexFill" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#262A31"/>
+      <stop offset="1" stop-color="#0B0C0F"/>
+    </radialGradient>
+    <linearGradient id="hexStroke" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6B717C"/>
+      <stop offset="0.5" stop-color="#3A3F48"/>
+      <stop offset="1" stop-color="#1C1F24"/>
+    </linearGradient>
+    <linearGradient id="vFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF5A6A"/>
+      <stop offset="0.55" stop-color="#FF2E4D"/>
+      <stop offset="1" stop-color="#A80019"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- badge -->
+  <polygon points="256,22 459,139 459,373 256,490 53,373 53,139" fill="url(#hexFill)" stroke="url(#hexStroke)" stroke-width="16" stroke-linejoin="round"/>
+  <polygon points="256,58 428,157 428,355 256,454 84,355 84,157" fill="none" stroke="#FF2E4D" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- speed lines -->
+  <g fill="#FF2E4D" filter="url(#glow)">
+    <polygon points="96,206 168,206 160,222 88,222"/>
+    <polygon points="110,240 178,240 170,256 102,256" opacity="0.75"/>
+    <polygon points="124,274 188,274 180,290 116,290" opacity="0.5"/>
+  </g>
+  <!-- V blade -->
+  <g filter="url(#glow)">
+    <polygon points="150,140 222,140 262,292 302,140 374,140 290,392 236,392" fill="url(#vFill)"/>
+    <polygon points="150,140 222,140 262,292 302,140 374,140 290,392 236,392" fill="url(#shine)"/>
+  </g>
+  <!-- cut through the V -->
+  <polygon points="120,318 410,214 410,228 120,332" fill="#14161A"/>
+  <!-- small "1G" tag -->
+  <text x="256" y="430" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="30" letter-spacing="4" fill="#9AA0AA">1G</text>
+</svg>
